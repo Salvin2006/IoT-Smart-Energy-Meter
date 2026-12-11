@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Salvin",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-led", "id": "ledAlarm", "top": -90, "left": 150, "attrs": { "color": "red", "label": "Alarm" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -40, "left": 150, "attrs": { "value": "330" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -90, "left": 250, "attrs": { "volume": "0.1" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:2", "r1:1", "green", [] ],
+    [ "r1:2", "ledAlarm:A", "green", [] ],
+    [ "ledAlarm:C", "esp:GND.1", "black", [] ],
+    [ "esp:25", "bz1:2", "orange", [] ],
+    [ "bz1:1", "esp:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}

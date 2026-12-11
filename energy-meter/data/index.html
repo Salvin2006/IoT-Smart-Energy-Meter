@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Smart Energy Meter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Smart Energy Meter</h1>
+  <div id="banner" class="banner ok">--</div>
+
+  <div class="grid">
+    <div class="card"><span>Voltage</span><b id="v">--</b> V</div>
+    <div class="card"><span>Current</span><b id="i">--</b> A</div>
+    <div class="card"><span>Real power</span><b id="p">--</b> W</div>
+    <div class="card"><span>Power factor</span><b id="pf">--</b></div>
+    <div class="card"><span>Apparent</span><b id="s">--</b> VA</div>
+    <div class="card"><span>Energy</span><b id="e">--</b> kWh</div>
+  </div>
+
+  <canvas id="chart" width="600" height="160"></canvas>
+
+  <div class="controls">
+    <button onclick="setRelay('on')">Relay ON / reset trip</button>
+    <button class="danger" onclick="setRelay('off')">Relay OFF</button>
+    <label>Overcurrent limit (A)
+      <input id="limit" type="number" step="0.1" value="5">
+      <button onclick="setLimit()">Set</button>
+    </label>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

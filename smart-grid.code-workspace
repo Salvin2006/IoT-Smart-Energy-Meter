@@ -1,0 +1,7 @@
+{
+  "folders": [
+    { "path": "energy-meter" },
+    { "path": "theft-detector" },
+    { "path": "shared" }
+  ]
+}

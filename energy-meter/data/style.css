@@ -1,0 +1,17 @@
+:root { --bg:#fff; --fg:#111; --card:#f2f2f2; --ok:#1b8a3a; --bad:#c62828; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121212; --fg:#eee; --card:#1e1e1e; }
+}
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--fg); max-width: 720px; margin: 0 auto; padding: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+.card { background: var(--card); border-radius: 10px; padding: 12px; }
+.card span { display: block; font-size: 12px; opacity: .7; }
+.card b { font-size: 24px; }
+.banner { padding: 10px; border-radius: 8px; color: #fff; font-weight: 600; text-align: center; }
+.banner.ok { background: var(--ok); }
+.banner.bad { background: var(--bad); }
+canvas { width: 100%; background: var(--card); border-radius: 10px; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; align-items: center; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; cursor: pointer; }
+button.danger { background: var(--bad); color: #fff; }
+input { width: 70px; padding: 6px; }
